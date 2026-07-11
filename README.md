@@ -564,3 +564,281 @@ Nova AI Learning Buddy combines modern web technologies with Large Language Mode
 - 📱 Cross-platform compatibility
 
 ---
+# 🚀 Installation & Setup
+
+Nova AI Learning Buddy can be set up locally within a few minutes. Follow the steps below to start your personalized AI learning experience.
+
+---
+
+## 📋 Prerequisites
+
+Before installing the project, ensure the following software is available on your system.
+
+| Requirement | Version |
+|------------|---------|
+| Python | 3.10 or later |
+| Git | Latest |
+| VS Code (Recommended) | Latest |
+| Groq API Key | Required |
+
+---
+
+## 📥 Clone the Repository
+
+```bash
+git clone https://github.com/<your-username>/AI-Learning-Buddy.git
+
+cd AI-Learning-Buddy
+```
+
+---
+
+## 🐍 Create a Virtual Environment
+
+### Windows
+
+```bash
+python -m venv venv
+
+venv\Scripts\activate
+```
+
+### Linux / macOS
+
+```bash
+python3 -m venv venv
+
+source venv/bin/activate
+```
+
+---
+
+## 📦 Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## 🔑 Configure Environment Variables
+
+Create a file named
+
+```text
+.env
+```
+
+Add your Groq API Key
+
+```env
+GROQ_API_KEY=your_groq_api_key_here
+```
+
+> Never commit your `.env` file to GitHub.
+
+---
+
+## ▶ Run the Application
+
+```bash
+streamlit run app.py
+```
+
+The application will automatically launch in your browser.
+
+If not, open
+
+```text
+http://localhost:8501
+```
+
+---
+
+## ☁ Deployment
+
+Nova can be deployed easily on:
+
+- ✅ Streamlit Community Cloud
+- ✅ Render
+- ✅ Railway
+- ✅ Azure App Service
+- ✅ Docker Containers
+
+For Streamlit Cloud deployment:
+
+1. Push your repository to GitHub.
+2. Connect your GitHub account to Streamlit Community Cloud.
+3. Select the repository.
+4. Add the following secret:
+
+```toml
+GROQ_API_KEY="your_groq_api_key"
+```
+
+5. Deploy.
+
+---
+
+# 🎮 User Guide
+
+Nova is designed to provide an intuitive AI-powered learning experience.
+
+---
+
+## Step 1 — Choose a Learning Mode
+
+Select one of the available AI learning activities from the sidebar.
+
+| Learning Mode | Purpose |
+|--------------|---------|
+| 📘 Explain Concept | Learn a new topic from scratch |
+| 🌍 Real-Life Example | Understand practical applications |
+| 📝 Quiz Generator | Test your knowledge |
+| ✅ Evaluate Answer | Receive detailed AI feedback |
+| 💬 Ask Anything | General AI assistance |
+| 📅 Study Planner | Create personalized study plans |
+| 🃏 Flashcards | Generate revision cards |
+| 🎯 Interview Questions | Prepare for interviews |
+
+---
+
+## Step 2 — Enter Your Topic
+
+Examples
+
+```
+Machine Learning
+
+Binary Search
+
+Photosynthesis
+
+Operating Systems
+
+Computer Networks
+
+Linear Regression
+
+Neural Networks
+
+Python Decorators
+```
+
+---
+
+## Step 3 — Customize Learning
+
+Nova adapts responses according to your preferences.
+
+### Difficulty Levels
+
+| Level | Description |
+|--------|-------------|
+| 🟢 Beginner | Easy explanations with fundamentals |
+| 🟡 Intermediate | Balanced technical depth |
+| 🔴 Advanced | Professional and interview-level content |
+
+---
+
+### Learning Styles
+
+Choose how you prefer to learn.
+
+- 👀 Visual
+- 🛠 Practical
+- 📖 Conceptual
+- 📝 Exam-Oriented
+
+---
+
+### Response Length
+
+Choose between
+
+- Short
+- Medium
+- Detailed
+
+---
+
+### Learning Tips
+
+Enable this option to receive
+
+- Memory Tricks
+- Revision Techniques
+- Study Tips
+- Common Mistakes
+- Practice Suggestions
+
+---
+
+## Step 4 — Generate AI Response
+
+Click
+
+```
+🚀 Generate AI Response
+```
+
+Nova sends an optimized prompt to **Groq AI**, processes the response, and displays structured educational content.
+
+---
+
+## Step 5 — Continue Learning
+
+After receiving a response, you can:
+
+- 📥 Download Notes
+- 📚 Review Session History
+- 💬 Continue the Conversation
+- 🎯 Generate Interview Questions
+- 📝 Create a Quiz
+- 🃏 Generate Flashcards
+- 📅 Build a Study Plan
+
+---
+
+## 💡 Example Workflow
+
+```text
+Choose Topic
+        │
+        ▼
+Select Learning Mode
+        │
+        ▼
+Customize Preferences
+        │
+        ▼
+Generate AI Response
+        │
+        ▼
+Review & Learn
+        │
+        ▼
+Practice Using Quiz
+        │
+        ▼
+Revise with Flashcards
+        │
+        ▼
+Track Learning Progress
+```
+
+---
+
+## 🎯 Best Practices
+
+For the best learning experience:
+
+- Start with **Explain Concept**
+- Reinforce understanding using **Real-Life Examples**
+- Test yourself with the **Quiz Generator**
+- Revise using **Flashcards**
+- Build long-term plans using the **Study Planner**
+- Practice interview questions before assessments
+- Review previous sessions regularly for reinforcement
+
+---
