@@ -1111,3 +1111,246 @@ The project follows several software engineering best practices.
 - AI Service Abstraction
 
 ---
+# 🚀 Roadmap & Future Enhancements
+
+Nova AI Learning Buddy is designed with scalability in mind. While the current version provides a comprehensive AI-powered learning experience, the architecture allows many advanced capabilities to be added in future releases.
+
+---
+
+## 📅 Development Roadmap
+
+### ✅ Version 1.0
+
+- AI-powered concept explanations
+- Real-life examples
+- Quiz generation
+- Answer evaluation
+- Ask Anything mode
+- Groq AI integration
+- Modern Streamlit interface
+
+---
+
+### ✅ Version 2.0
+
+- Personalized study planner
+- AI-generated flashcards
+- Interview preparation module
+- Premium UI redesign
+- Session history
+- Download responses
+- Enhanced prompt engineering
+
+---
+
+### 🚧 Version 3.0
+
+- Interactive Quiz Interface
+- Quiz Scoring Dashboard
+- AI Progress Tracking
+- Learning Analytics
+- Better Chat Experience
+- Theme Customization
+- Mobile Responsive Improvements
+
+---
+
+### 🔮 Planned Features
+
+#### 🤖 Artificial Intelligence
+
+- Multi-model AI support
+- AI model switching
+- Context-aware conversations
+- Personalized recommendations
+- AI memory between sessions
+- Learning progress prediction
+
+---
+
+#### 📚 Learning Features
+
+- PDF Notes Generator
+- Automatic Mind Maps
+- AI-generated Cheat Sheets
+- Formula Sheets
+- Coding Playground
+- Interactive Coding Challenges
+- Concept Revision Mode
+- AI Mock Tests
+
+---
+
+#### 🎯 Student Productivity
+
+- Daily Study Goals
+- Learning Streak System
+- Achievement Badges
+- Progress Dashboard
+- Pomodoro Study Timer
+- Task Management
+- Calendar Integration
+- Goal Tracking
+
+---
+
+#### 🌐 Collaboration
+
+- User Authentication
+- Cloud Sync
+- Team Study Rooms
+- Shared Flashcards
+- Collaborative Notes
+- Community Discussions
+
+---
+
+#### 📱 Platform Expansion
+
+- Mobile Application
+- Desktop Application
+- Voice Assistant
+- Speech-to-Text Learning
+- Offline Mode
+- Browser Extension
+
+---
+
+## 📈 Long-Term Vision
+
+Nova aims to become a complete AI-powered educational ecosystem that assists learners throughout their academic and professional journey.
+
+Future releases will focus on:
+
+- Personalized learning paths
+- AI-assisted exam preparation
+- Intelligent revision scheduling
+- Adaptive learning algorithms
+- Enterprise educational solutions
+- Integration with LMS platforms
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome and greatly appreciated.
+
+Whether you're fixing bugs, improving the UI, optimizing prompts, or adding new learning features, your contributions help make Nova AI Learning Buddy even better.
+
+---
+
+## 🛠 Ways to Contribute
+
+- Report bugs
+- Improve documentation
+- Enhance the UI/UX
+- Optimize AI prompts
+- Add new learning modules
+- Improve performance
+- Refactor code
+- Suggest new features
+
+---
+
+## 🍴 Contribution Workflow
+
+### 1. Fork the Repository
+
+Create your own copy of the project.
+
+---
+
+### 2. Clone Your Fork
+
+```bash
+git clone https://github.com/your-username/AI-Learning-Buddy.git
+```
+
+---
+
+### 3. Create a Feature Branch
+
+```bash
+git checkout -b feature/amazing-feature
+```
+
+---
+
+### 4. Make Your Changes
+
+- Follow existing coding conventions.
+- Write clean, readable code.
+- Keep commits meaningful.
+- Test changes before submitting.
+
+---
+
+### 5. Commit Your Changes
+
+```bash
+git commit -m "feat: add amazing feature"
+```
+
+---
+
+### 6. Push Your Branch
+
+```bash
+git push origin feature/amazing-feature
+```
+
+---
+
+### 7. Open a Pull Request
+
+Submit your Pull Request with:
+
+- Description of changes
+- Screenshots (if UI changes)
+- Testing information
+- Related issues
+
+---
+
+## 💻 Coding Standards
+
+The project follows these principles:
+
+- Clean Architecture
+- Modular Components
+- Meaningful Variable Names
+- Reusable Functions
+- Proper Documentation
+- Consistent Formatting
+- Secure API Handling
+
+---
+
+## 🧪 Testing Checklist
+
+Before submitting changes, verify that:
+
+- Application launches successfully
+- Groq API responses work correctly
+- No sensitive information is committed
+- UI renders correctly
+- Session history works
+- Download functionality works
+- No console errors are present
+
+---
+
+## 💡 Feature Requests
+
+Ideas for future improvements are always welcome.
+
+When suggesting a feature, include:
+
+- Problem statement
+- Proposed solution
+- Expected benefits
+- Possible implementation ideas
+
+Constructive discussions and suggestions are encouraged to help improve the project.
+
+---
