@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1B5E20,100:8D6E63&text=NOVA%20AI%20LEARN%20BUDDY&fontSize=48&fontColor=FFE082&animation=fadeIn"/>
 </p>
 
-div align="center">
+
 
 # 🎓 Nova AI Learning Buddy
 
@@ -20,6 +20,7 @@ div align="center">
 ![Version](https://img.shields.io/badge/Version-v3.0-purple?style=for-the-badge)
 
 </div>
+APP LINK: https://ai-learn-buddy-8ucjzdk7gcbwhbocrafk9t.streamlit.app/
 
 ---
 
