@@ -30,3 +30,123 @@ Unlike traditional educational tools, Nova adapts explanations based on the lear
 > **Mission:** Empower learners with intelligent, personalized, and interactive AI-driven education.
 
 ---
+# ✨ Core Features
+
+Nova AI Learning Buddy combines AI-powered tutoring, personalized learning, and productivity tools into one unified platform.
+
+<div align="center">
+
+| 🎓 Learning | 🧠 AI Intelligence | 📈 Productivity | 🎨 Experience |
+|-------------|-------------------|-----------------|--------------|
+| Concept Explanations | Groq LLM Integration | Study Planner | Premium Glass UI |
+| Real-Life Examples | Prompt Engineering | Flashcards | Dark Theme |
+| Interactive Quizzes | Personalized Responses | Session History | Responsive Design |
+| Interview Preparation | Context-Aware Learning | Export Notes | Smooth Animations |
+| Answer Evaluation | Fast AI Generation | Learning Analytics | Modern Dashboard |
+
+</div>
+
+---
+
+# 🚀 Learning Modes
+
+Nova provides multiple AI-powered learning experiences designed for different stages of the learning journey.
+
+| Mode | Description | Best For |
+|------|-------------|----------|
+| 📘 Explain Concept | Breaks down complex topics into beginner-friendly explanations with structured learning. | Understanding new concepts |
+| 🌍 Real-Life Examples | Connects theoretical concepts with practical real-world scenarios. | Practical learning |
+| 📝 AI Quiz Generator | Creates multiple-choice quizzes with answers and explanations. | Self-assessment |
+| ✅ Evaluate Answer | Reviews learner responses, provides scores, corrections, and improvement suggestions. | Practice & revision |
+| 💬 Ask Anything | General AI assistant for doubts and concept clarification. | Instant support |
+| 📅 Study Planner | Generates personalized learning roadmaps based on difficulty level. | Long-term learning |
+| 🃏 Flashcards | Generates revision flashcards for active recall and memory retention. | Quick revision |
+| 🎯 Interview Questions | Creates beginner to advanced interview questions with model answers. | Technical interview preparation |
+
+---
+
+# 🌟 Premium Highlights
+
+### 🧠 Intelligent Learning
+
+- Adaptive AI explanations based on learning preferences
+- Personalized difficulty levels
+- Context-aware responses
+- Structured markdown formatting
+- Revision summaries
+- Learning tips and memory tricks
+
+---
+
+### ⚡ High Performance
+
+- Powered by **Groq AI** for ultra-fast inference
+- Optimized prompt engineering
+- Lightweight Streamlit frontend
+- Fast response generation
+- Efficient session management
+
+---
+
+### 🎨 Premium User Experience
+
+- Modern dark interface
+- Glassmorphism design
+- Gradient backgrounds
+- Smooth hover effects
+- Responsive layout
+- Clean typography
+- Professional dashboard
+
+---
+
+### 📊 Learning Productivity
+
+- Study progress tracking
+- Download AI-generated notes
+- Session history
+- Multiple learning styles
+- Difficulty customization
+- Organized learning workflow
+
+---
+
+# 💡 Why Nova?
+
+Unlike generic AI chatbots, Nova is designed specifically for **education**.
+
+It doesn't simply answer questions—it helps users **understand**, **practice**, **revise**, and **prepare** through multiple learning modes that simulate the guidance of a personal tutor.
+
+### Nova focuses on:
+
+- 📖 Conceptual Understanding
+- 🎯 Active Recall
+- 📝 Practice & Assessment
+- 📚 Long-Term Learning
+- 💼 Interview Preparation
+- 🚀 Personalized AI Tutoring
+
+---
+
+<div align="center">
+
+## 📈 Platform Highlights
+
+| Feature | Availability |
+|----------|-------------|
+| 🤖 AI Tutor | ✅ |
+| 📘 Concept Learning | ✅ |
+| 🌍 Real-Life Examples | ✅ |
+| 📝 Quiz Generator | ✅ |
+| 🃏 Flashcards | ✅ |
+| 📅 Study Planner | ✅ |
+| 🎯 Interview Questions | ✅ |
+| 💬 AI Assistant | ✅ |
+| 📊 Learning Analytics | ✅ |
+| 📥 Export Notes | ✅ |
+| 🌙 Dark Theme | ✅ |
+| 📱 Responsive UI | ✅ |
+
+</div>
+
+---
