@@ -340,3 +340,227 @@ A short walkthrough demonstrating:
 - Session History
 
 ---
+# 🏗️ System Architecture
+
+Nova AI Learning Buddy follows a modular architecture that separates the user interface, AI services, prompt engineering, session management, and utility functions into independent components. This approach improves maintainability, scalability, and future feature expansion.
+
+---
+
+## High-Level Architecture
+
+```text
+                           ┌───────────────────────────┐
+                           │         User              │
+                           └─────────────┬─────────────┘
+                                         │
+                                         ▼
+                     ┌──────────────────────────────┐
+                     │     Streamlit Interface      │
+                     │ (Dashboard • Sidebar • UI)   │
+                     └─────────────┬────────────────┘
+                                   │
+             ┌─────────────────────┼─────────────────────┐
+             ▼                     ▼                     ▼
+     Prompt Engine          Session Manager       Input Validation
+             │                     │                     │
+             └─────────────────────┼─────────────────────┘
+                                   │
+                                   ▼
+                        Groq AI Service Layer
+                                   │
+                                   ▼
+                    Llama 3.x Large Language Model
+                                   │
+                                   ▼
+                      Response Processing Engine
+                                   │
+                                   ▼
+                      Rich Markdown Response Renderer
+                                   │
+                                   ▼
+                             User Interface
+```
+
+---
+
+## AI Processing Pipeline
+
+Every request follows the workflow below.
+
+```text
+User Input
+      │
+      ▼
+Topic Validation
+      │
+      ▼
+Learning Preferences
+      │
+      ▼
+Prompt Engineering
+      │
+      ▼
+Groq API
+      │
+      ▼
+LLM Response
+      │
+      ▼
+Formatting & Parsing
+      │
+      ▼
+Response Rendering
+      │
+      ▼
+Session History
+```
+
+---
+
+## Component Overview
+
+| Component | Responsibility |
+|------------|----------------|
+| **Dashboard** | Main learning interface |
+| **Sidebar** | Navigation and preferences |
+| **Prompt Engine** | Builds optimized AI prompts |
+| **Groq Service** | Handles all AI communication |
+| **Session Manager** | Maintains learning history |
+| **Response Renderer** | Formats AI output beautifully |
+| **Utilities** | Helper functions and validation |
+
+---
+
+## Design Principles
+
+Nova was designed around the following software engineering principles:
+
+- Modular Architecture
+- Separation of Concerns
+- Reusable Components
+- Scalable AI Service Layer
+- Secure Environment Variable Management
+- Responsive User Experience
+- Maintainable Codebase
+
+---
+
+# 📁 Project Structure
+
+```text
+AI-Learning-Buddy/
+│
+├── 📄 app.py
+│   └── Main Streamlit application entry point
+│
+├── 📄 requirements.txt
+├── 📄 README.md
+├── 📄 .env.example
+├── 📄 .gitignore
+│
+├── 📂 assets/
+│   ├── styles.css
+│   ├── logo.png
+│   ├── icons/
+│   └── screenshots/
+│
+├── 📂 components/
+│   ├── dashboard.py
+│   ├── sidebar.py
+│   ├── metrics.py
+│   ├── cards.py
+│   ├── footer.py
+│   └── response_renderer.py
+│
+├── 📂 services/
+│   ├── groq_service.py
+│   ├── prompt_engine.py
+│   ├── parser.py
+│   └── ai_factory.py
+│
+├── 📂 pages/
+│   ├── explain.py
+│   ├── quiz.py
+│   ├── flashcards.py
+│   ├── study_plan.py
+│   ├── interview.py
+│   └── history.py
+│
+├── 📂 utils/
+│   ├── session.py
+│   ├── validators.py
+│   ├── exporter.py
+│   └── helpers.py
+│
+└── 📂 config/
+    ├── constants.py
+    └── settings.py
+```
+
+> **Note:** The repository may currently contain a simplified structure while development is in progress. The modular layout above represents the planned production architecture.
+
+---
+
+# ⚙️ Technology Stack
+
+Nova AI Learning Buddy combines modern web technologies with Large Language Models to deliver a responsive AI-powered educational platform.
+
+---
+
+## Frontend
+
+| Technology | Purpose |
+|------------|---------|
+| **Streamlit** | Interactive Web Application |
+| **HTML + CSS** | Custom UI Styling |
+| **Glassmorphism UI** | Premium Interface |
+| **Markdown** | Rich Response Rendering |
+
+---
+
+## Backend
+
+| Technology | Purpose |
+|------------|---------|
+| **Python 3.11+** | Core Programming Language |
+| **Groq SDK** | AI Inference |
+| **python-dotenv** | Environment Variables |
+| **JSON** | Session Export |
+| **OS Module** | Configuration |
+
+---
+
+## Artificial Intelligence
+
+| Technology | Purpose |
+|------------|---------|
+| **Groq Cloud** | Ultra-fast AI inference |
+| **Llama 3.x** | Large Language Model |
+| **Prompt Engineering** | Personalized learning responses |
+| **Context-aware Generation** | Adaptive explanations |
+
+---
+
+## Development Tools
+
+| Tool | Usage |
+|------|-------|
+| VS Code | Development |
+| Git | Version Control |
+| GitHub | Source Code Hosting |
+| Streamlit Cloud | Deployment |
+
+---
+
+## Technical Highlights
+
+- ⚡ Ultra-fast AI inference using Groq
+- 🧠 Prompt-engineered educational responses
+- 🎯 Personalized learning experience
+- 📊 Modular software architecture
+- 🔐 Secure API key management
+- 🎨 Responsive premium UI
+- 🚀 Cloud deployment ready
+- 📱 Cross-platform compatibility
+
+---
