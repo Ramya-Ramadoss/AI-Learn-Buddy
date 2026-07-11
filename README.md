@@ -150,3 +150,193 @@ It doesn't simply answer questions—it helps users **understand**, **practice**
 </div>
 
 ---
+# 📸 Application Preview
+
+> **Nova AI Learning Buddy** is designed with a modern, responsive interface that delivers a seamless AI-powered learning experience.
+
+> **📌 Tip:** Replace the placeholder images below with your own screenshots after deployment.
+
+---
+
+## 🏠 Dashboard
+
+<p align="center">
+<img src="screenshots/dashboard.png" width="95%">
+</p>
+
+The dashboard provides an intuitive overview of the learning platform with quick access to all AI-powered learning modes, user preferences, and session statistics.
+
+---
+
+## 📖 Concept Learning
+
+<p align="center">
+<img src="screenshots/explain.png" width="95%">
+</p>
+
+Generate beginner-friendly explanations, structured notes, summaries, and learning tips for any topic.
+
+### Highlights
+
+- Step-by-step explanations
+- Real-world applications
+- Easy-to-understand language
+- Revision summary
+- Common mistakes
+
+---
+
+## 📝 AI Quiz Generator
+
+<p align="center">
+<img src="screenshots/quiz.png" width="95%">
+</p>
+
+Generate interactive quizzes with detailed explanations to reinforce learning.
+
+### Includes
+
+- Multiple Choice Questions
+- Correct Answers
+- Explanations
+- Difficulty Levels
+- Revision Questions
+
+---
+
+## 🃏 Flashcards
+
+<p align="center">
+<img src="screenshots/flashcards.png" width="95%">
+</p>
+
+Generate AI-powered revision flashcards for active recall and long-term memory retention.
+
+### Designed for
+
+- Quick Revision
+- Active Recall
+- Exam Preparation
+- Memory Reinforcement
+
+---
+
+## 📅 Personalized Study Planner
+
+<p align="center">
+<img src="screenshots/study-plan.png" width="95%">
+</p>
+
+Automatically create structured learning roadmaps with milestones, timelines, and recommended study schedules.
+
+Features include:
+
+- Weekly Planning
+- Daily Goals
+- Milestones
+- Practice Schedule
+- Revision Timeline
+
+---
+
+## 🎯 Interview Preparation
+
+<p align="center">
+<img src="screenshots/interview.png" width="95%">
+</p>
+
+Prepare for technical interviews with AI-generated interview questions, expected answers, and follow-up discussions.
+
+Supports
+
+- Beginner
+- Intermediate
+- Advanced
+
+---
+
+## 💬 AI Chat Mode
+
+<p align="center">
+<img src="screenshots/chat.png" width="95%">
+</p>
+
+Interact naturally with Nova using a conversational interface designed for continuous learning and doubt clarification.
+
+---
+
+# 🖥 User Interface Highlights
+
+<div align="center">
+
+| Dashboard | Learning | Quiz | Flashcards |
+|-----------|----------|------|------------|
+| ✅ Modern Layout | ✅ Interactive | ✅ AI Generated | ✅ Active Recall |
+
+| Study Planner | Interview | Chat | Analytics |
+|---------------|-----------|------|------------|
+| ✅ Personalized | ✅ Technical | ✅ Continuous | ✅ Progress |
+
+</div>
+
+---
+
+# 🎨 UI Design Principles
+
+Nova follows modern UI/UX principles to create an engaging learning environment.
+
+### 🌌 Visual Design
+
+- Premium Dark Theme
+- Glassmorphism Effects
+- Smooth Animations
+- Modern Card Layout
+- Gradient Accents
+- Responsive Design
+
+---
+
+### ⚡ User Experience
+
+- Minimal Click Navigation
+- Fast AI Responses
+- Clean Information Hierarchy
+- Accessible Typography
+- Beginner-Friendly Interface
+
+---
+
+# 📱 Responsive Design
+
+Nova is optimized for multiple devices.
+
+| Device | Supported |
+|----------|-----------|
+| 💻 Desktop | ✅ |
+| 🖥 Laptop | ✅ |
+| 📱 Mobile | ✅ |
+| 📲 Tablet | ✅ |
+
+---
+
+# 🎥 Demo
+
+After deployment, replace this section with your demo GIF.
+
+<p align="center">
+
+<img src="screenshots/demo.gif" width="95%">
+
+</p>
+
+A short walkthrough demonstrating:
+
+- Topic Selection
+- AI Explanation
+- Quiz Generation
+- Flashcards
+- Study Plan
+- Interview Mode
+- Session History
+
+---
