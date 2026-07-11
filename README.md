@@ -1354,3 +1354,160 @@ When suggesting a feature, include:
 Constructive discussions and suggestions are encouraged to help improve the project.
 
 ---
+# 📄 License
+
+This project is licensed under the **MIT License**.
+
+You are free to use, modify, and distribute this project in accordance with the terms of the MIT License.
+
+For more information, refer to the **LICENSE** file included in this repository.
+
+---
+
+# 🙏 Acknowledgements
+
+Nova AI Learning Buddy was built using several amazing open-source technologies and AI platforms.
+
+Special thanks to:
+
+- 💙 **Python** for powering the backend.
+- ❤️ **Streamlit** for enabling rapid web application development.
+- ⚡ **Groq** for providing ultra-fast LLM inference.
+- 🤖 **Llama 3** family of models for intelligent response generation.
+- 🌍 The Open Source Community for continuous inspiration and innovation.
+
+---
+
+# 📊 Project Summary
+
+| Category | Details |
+|----------|----------|
+| Project Name | Nova AI Learning Buddy |
+| Version | v3.0 |
+| Status | Active Development |
+| Language | Python |
+| Framework | Streamlit |
+| AI Provider | Groq |
+| Model | Llama 3.x |
+| Architecture | Modular |
+| License | MIT |
+
+---
+
+# 📈 Repository Statistics
+
+### Current Highlights
+
+- 🎓 8 AI Learning Modes
+- ⚡ Groq Powered AI
+- 🧠 Personalized Prompt Engineering
+- 📚 Study Planner
+- 📝 Quiz Generator
+- 🃏 Flashcards
+- 🎯 Interview Preparation
+- 📥 Download Responses
+- 🌙 Premium Dark Theme
+- 📱 Responsive Interface
+
+---
+
+# 🎯 Learning Objectives
+
+Nova AI Learning Buddy is designed to help learners:
+
+- Understand difficult concepts faster
+- Practice through AI-generated quizzes
+- Revise using flashcards
+- Build personalized study plans
+- Prepare for technical interviews
+- Learn according to their preferred learning style
+
+---
+
+# 💼 Portfolio Value
+
+This project demonstrates practical experience with:
+
+- Large Language Model Integration
+- Prompt Engineering
+- Streamlit Application Development
+- API Integration
+- Modular Software Design
+- User Interface Design
+- State Management
+- Environment Variable Management
+- Python Development
+- AI Product Development
+
+---
+
+# 🌟 Future Vision
+
+Nova AI Learning Buddy is envisioned as a complete AI-powered learning ecosystem.
+
+Future versions aim to include:
+
+- 🤖 AI Memory
+- 🎤 Voice Interaction
+- 📄 PDF Summarization
+- 🧠 Mind Map Generation
+- 📈 Learning Analytics Dashboard
+- 🌍 Multi-language Support
+- 👥 User Authentication
+- ☁ Cloud Database
+- 📱 Mobile Application
+- 🖥 Desktop Application
+
+---
+
+# 👩‍💻 Author
+
+## Ramya Ramadoss
+
+**B.Tech Computer Science Engineering (CSE)**
+
+Passionate about building AI-powered applications, intelligent learning systems, and data-driven software solutions.
+
+### Connect with Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/your-profile
+- 💻 GitHub: https://github.com/Ramya-Ramadoss
+- 📧 Email: your-email@example.com
+
+> Replace the placeholder links above with your actual profile links before publishing.
+
+---
+
+# ⭐ Support the Project
+
+If you found this project useful or interesting:
+
+⭐ Star the repository
+
+🍴 Fork the project
+
+🛠 Contribute improvements
+
+🐞 Report issues
+
+💡 Suggest new features
+
+Your support helps improve the project and encourages further development.
+
+---
+
+<div align="center">
+
+# 🎓 Nova AI Learning Buddy
+
+### *Learn • Practice • Revise • Grow*
+
+---
+
+**Built with ❤️ using Python, Streamlit, Groq AI & Llama 3**
+
+### 🚀 Empowering Personalized Learning Through Artificial Intelligence
+
+⭐ **If you enjoyed this project, don't forget to Star the Repository!** ⭐
+
+</div>
