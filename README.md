@@ -1,4 +1,8 @@
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1B5E20,100:8D6E63&text=NOVA%20AI%20LEARN%20BUDDY&fontSize=48&fontColor=FFE082&animation=fadeIn"/>
+</p>
+
+div align="center">
 
 # 🎓 Nova AI Learning Buddy
 
